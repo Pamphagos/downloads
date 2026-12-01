@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-base=https://crazycat256.github.io/pamphagos/host
+base=https://pamphagos.github.io/downloads/host
 key_sha256=a7df0dc5493fcbc38ad2df2e0840023bff790350a5a623074f0ab4c744e588ee
 case "$(uname -m)" in
     x86_64) arch=amd64 ;;
