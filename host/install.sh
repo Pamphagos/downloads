@@ -48,6 +48,7 @@ mkdir "$tmpdir/archive"
 tar -xzf "$tmpdir/$file" -C "$tmpdir/archive"
 sh "$tmpdir/archive/install-archive.sh" "$tmpdir/$file"
 systemctl --user enable --now pamphagos.service
+systemctl --user enable pamphagos-autostart.service
 printf '%s\n' 'Pamphagos is installed. Run pamphagos check-updates to inspect host and image versions.'
 case ":$PATH:" in
     *":$HOME/.local/bin:"*) ;;
